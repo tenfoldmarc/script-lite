@@ -4,7 +4,7 @@
 
 Give it a topic, get 10 hooks and a ready-to-record video script that sounds like a real person talking, not AI. One-time voice paste, no scraping, no accounts, no setup.
 
-This is the **free** version. The full `/script` (auto-analyzes your real posted videos to learn your exact voice, scrapes competitors for what's working right now, builds a hooks database that grows weekly, and runs hands-free) is inside [AI Builders](https://skool.com/ten-fold).
+This is the **free** version. The full `/script` (auto-analyzes your real posted videos to learn your exact voice, scrapes competitors for what's working right now, builds a hooks database that grows weekly, and runs hands-free) is part of the Go Viral System inside [AI Builders](https://skool.com/ten-fold).
 
 ---
 
@@ -46,8 +46,8 @@ First run walks you through the one-time voice paste. After that, just give it a
 
 ---
 
-## Want the full version?
+## Get the Go Viral System
 
-The complete `/script` learns your voice from your actual posted videos, pulls hooks from what's going viral in your niche right now, builds a hook bank that grows every week, and gets sharper every time you use it. It's inside AI Builders: [skool.com/ten-fold](https://skool.com/ten-fold)
+The complete `/script` learns your voice from your actual posted videos, pulls hooks from what's going viral in your niche right now, builds a hook bank that grows every week, and gets sharper every time you use it. Get the Go Viral System inside AI Builders: [skool.com/ten-fold](https://skool.com/ten-fold)
 
 Built by [@tenfoldmarc](https://www.instagram.com/tenfoldmarc).
